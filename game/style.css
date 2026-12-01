@@ -1,0 +1,40 @@
+/* Lumen Drift — page chrome around the game canvas. */
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: #07040f;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Trebuchet MS", Verdana, sans-serif;
+}
+
+.stage {
+  padding: 18px;
+}
+
+#game {
+  display: block;
+  width: 960px;
+  height: 640px;
+  border: 1px solid #3b2358;
+  border-radius: 10px;
+  box-shadow: 0 0 42px rgba(122, 74, 226, 0.35), 0 0 120px rgba(46, 16, 101, 0.5);
+  background: #0a0618;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
