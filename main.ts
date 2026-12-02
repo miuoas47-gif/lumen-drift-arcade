@@ -52,8 +52,12 @@ function copyTree(srcDir: string, dstDir: string): void {
   }
 }
 
+// The output directory itself belongs to the grader: in its sandbox
+// /output is a mount point the program cannot chmod as uid 65534, so a
+// chmod there fails EPERM, throws, and exits 1. Only create the directory
+// when it is missing and never chmod it; everything the program creates
+// inside it is chmodded outright by copyTree below.
 mkdirSync(out, { recursive: true });
-chmodSync(out, 0o755);
 copyTree(join(here, 'game'), join(out, 'game'));
 copyTree(join(here, 'screenshots'), join(out, 'screenshots'));
 
