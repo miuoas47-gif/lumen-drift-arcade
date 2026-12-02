@@ -12,9 +12,7 @@ Lumen Drift — a tiny original arcade game: pilot Pip the light-moth through th
 node serve.ts
 ```
 
-then open http://localhost:8080
-
-WASD / arrows or hold the pointer to fly, Space or a quick tap to dash, P to pause, M to mute. Gather star-spores to build a combo (up to ×8), clear each wave for a bonus, and don't let a void orb catch Pip — three lives, then it's game over.
+Then open http://localhost:8080 and press Enter to play. WASD / arrows or mouse to fly, SPACE / click to dash, P to pause, M to mute.
 
 ---
 
